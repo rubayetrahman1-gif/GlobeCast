@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f7f4">
+    <meta name="description" content="Explore country facts and current capital-city weather with GlobeCast.">
+    <title>GlobeCast — Country &amp; Weather Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="site-nav" aria-label="Main navigation">
+        <a href="#" class="brand" aria-label="GlobeCast home">
+            <span class="brand-mark" aria-hidden="true">G</span>
+            GlobeCast<span class="brand-period">.</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#about">About</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <p class="eyebrow"><span aria-hidden="true"></span> YOUR WORLD, AT A GLANCE</p>
+            <h1>One search.<br><span>A world of discovery.</span></h1>
+            <p class="hero-copy">Explore the places, people and weather that make every country unique.</p>
+
+            <form id="searchForm" class="search-form">
+                <label class="sr-only" for="searchBox">Country name</label>
+                <span class="search-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <circle cx="10.8" cy="10.8" r="6.8"></circle>
+                        <path d="m16 16 4.2 4.2"></path>
+                    </svg>
+                </span>
+                <input type="text" id="searchBox" placeholder="Try Japan, Brazil, or Iceland..." required>
+                <button type="submit">Explore <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="search-hint">Search by country name to get started</p>
+        </div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+        <div class="hero-stamp" aria-hidden="true">
+            <span>✳</span>
+            <small>THE WORLD<br>IS WAITING</small>
+        </div>
+    </header>
+
+    <main id="explore">
+        <div class="section-heading">
+            <div>
+                <p class="section-kicker">COUNTRY DIRECTORY</p>
+                <h2>Explore a country</h2>
+            </div>
+            <p class="section-note">Facts, flags &amp; local weather<br>all in one place.</p>
+        </div>
+
+        <p id="status" role="status" aria-live="polite">
+            <span class="status-sparkle" aria-hidden="true">✦</span>
+            Search for a country to explore its details.
+        </p>
+
+        <div id="displayArea"></div>
+    </main>
+
+    <footer id="about">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <a href="#" class="brand" aria-label="GlobeCast home">
+                    <span class="brand-mark" aria-hidden="true">G</span>
+                    GlobeCast<span class="brand-period">.</span>
+                </a>
+                <p>A little closer to everywhere.</p>
+            </div>
+            <div class="footer-meta">
+                <p>Made for curious minds <span aria-hidden="true"></span></p>
+                <p>
+                    Data by
+                    <a href="https://restcountries.com/" target="_blank" rel="noopener noreferrer">REST Countries</a>
+                    &amp;
+                    <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a>
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 GlobeCast</span>
+            
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
